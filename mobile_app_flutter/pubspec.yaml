@@ -1,0 +1,59 @@
+name: sdn_sumber_ringin
+description: Aplikasi Mobile SDN Sumber Ringin - PPDB Online & Informasi Sekolah
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Networking
+  http: ^1.2.1
+  dio: ^5.4.3+1
+
+  # State Management
+  provider: ^6.1.2
+
+  # Storage
+  shared_preferences: ^2.2.3
+
+  # Image
+  image_picker: ^1.1.2
+  cached_network_image: ^3.3.1
+  photo_view: ^0.15.0
+
+  # UI
+  google_fonts: ^6.2.1
+  flutter_staggered_grid_view: ^0.7.0
+  carousel_slider: ^4.2.1
+  shimmer: ^3.0.0
+  lottie: ^3.1.2
+  flutter_svg: ^2.0.10+1
+
+  # Utils
+  intl: ^0.19.0
+  url_launcher: ^6.3.0
+  share_plus: ^9.0.0
+  permission_handler: ^11.3.1
+  path_provider: ^2.1.4
+  connectivity_plus: ^6.0.4
+
+  # Icons
+  cupertino_icons: ^1.0.6
+  material_design_icons_flutter: ^7.0.7296
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
